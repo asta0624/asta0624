@@ -11671,7 +11671,7 @@
     "borderColor": "#060606",
     "fontFamily": "DM Sans",
     "borderRadius": 0,
-    "padding": 28,
+    "padding": 24,
     "themeMode": "auto",
     "templateStyle": "rugbedbugg",
     "transparentBackground": false
@@ -11679,7 +11679,7 @@
   "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796707669355_wqfcj",
-    "updatedAt": "2026-12-08T05:27:52.918Z"
+    "revision": "rev_1796707764195_tdk7f",
+    "updatedAt": "2026-12-08T05:29:27.786Z"
   }
 }
