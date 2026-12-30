@@ -32,6 +32,7 @@
   <rect class="gitascii-canvas-bg" width="800" height="1692" fill="#ffffff" rx="0" />
 
   
+  
     <g transform="translate(328, 58)" id="widget-widget_0982651d-1c4f-4769-be80-7015ea7ebafe">
 
       
@@ -58,242 +59,242 @@
       
       
       <svg xmlns="http://www.w3.org/2000/svg" width="328" height="328" viewBox="0 0 370 400" preserveAspectRatio="xMidYMid meet" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-<defs><linearGradient id="portrait-bg-widget_3693efb5-2c84-4172-8b97-c609359fa94f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050308"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
-<rect width="370" height="400" rx="12" fill="url(#portrait-bg-widget_3693efb5-2c84-4172-8b97-c609359fa94f)"/>
-<rect x="0.5" y="0.5" width="369" height="399" rx="12" fill="none" stroke="#060606" stroke-width="1"/>
-<line x1="0" y1="30" x2="370" y2="30" stroke="#060606"/>
-<circle cx="20" cy="15" r="5" fill="#ff5f56"/>
-<circle cx="36" cy="15" r="5" fill="#ffbd2e"/>
-<circle cx="52" cy="15" r="5" fill="#27c93f"/>
+<defs><linearGradient id="portrait-bg-widget_3693efb5-2c84-4172-8b97-c609359fa94f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050308" /><stop offset="1" stop-color="#0d1117" /></linearGradient></defs>
+<rect width="370" height="400" rx="12" fill="url(#portrait-bg-widget_3693efb5-2c84-4172-8b97-c609359fa94f)" />
+<rect x="0.5" y="0.5" width="369" height="399" rx="12" fill="none" stroke="#060606" stroke-width="1" />
+<line x1="0" y1="30" x2="370" y2="30" stroke="#060606" />
+<circle cx="20" cy="15" r="5" fill="#ff5f56" />
+<circle cx="36" cy="15" r="5" fill="#ffbd2e" />
+<circle cx="52" cy="15" r="5" fill="#27c93f" />
 <text x="185" y="19" fill="#7d8590" font-size="12" text-anchor="middle">asta0624@github: ~$ ./portrait.sh</text>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-0"><rect x="20" y="37.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.000s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-0"><rect x="20" y="37.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.000s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-0)"><text xml:space="preserve" x="20" y="40.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text></g>
-<rect y="38.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.000s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.000s"/><set attributeName="opacity" to="0" begin="0.050s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-1"><rect x="20" y="41.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.090s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="38.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.000s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.000s" /><set attributeName="opacity" to="0" begin="0.050s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-1"><rect x="20" y="41.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.090s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-1)"><text xml:space="preserve" x="20" y="44.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOo@@@O.      ..@@@OOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOo@</text></g>
-<rect y="42.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.090s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.090s"/><set attributeName="opacity" to="0" begin="0.140s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-2"><rect x="20" y="45.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.180s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="42.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.090s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.090s" /><set attributeName="opacity" to="0" begin="0.140s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-2"><rect x="20" y="45.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.180s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-2)"><text xml:space="preserve" x="20" y="48.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOo@@O .O@@@@@@@@Oo..@@OOoooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOo@</text></g>
-<rect y="46.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.180s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.180s"/><set attributeName="opacity" to="0" begin="0.230s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-3"><rect x="20" y="49.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.270s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="46.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.180s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.180s" /><set attributeName="opacity" to="0" begin="0.230s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-3"><rect x="20" y="49.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.270s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-3)"><text xml:space="preserve" x="20" y="53.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoO@O.O@@OOoOoooooOO@@oo@OOoOoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoO@</text></g>
-<rect y="50.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.270s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.270s"/><set attributeName="opacity" to="0" begin="0.320s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-4"><rect x="20" y="54.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.360s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="50.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.270s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.270s" /><set attributeName="opacity" to="0" begin="0.320s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-4"><rect x="20" y="54.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.360s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-4)"><text xml:space="preserve" x="20" y="57.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooO@oO@OoOooOoooOoooooO@O @@oOoooOoOoooOoOooOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOo@</text></g>
-<rect y="55.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.360s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.360s"/><set attributeName="opacity" to="0" begin="0.410s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-5"><rect x="20" y="58.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.450s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="55.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.360s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.360s" /><set attributeName="opacity" to="0" begin="0.410s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-5"><rect x="20" y="58.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.450s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-5)"><text xml:space="preserve" x="20" y="61.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOO@oOOOoooOoooooooOoOoooO@.@ooOoOooOoOoOooOoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoo@</text></g>
-<rect y="59.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.450s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.450s"/><set attributeName="opacity" to="0" begin="0.500s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-6"><rect x="20" y="62.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.540s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="59.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.450s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.450s" /><set attributeName="opacity" to="0" begin="0.500s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-6"><rect x="20" y="62.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.540s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-6)"><text xml:space="preserve" x="20" y="65.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOo@O.@ooOoooooOoOoooooooOo@ @OoOoOoOoOoOoOooOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoO@</text></g>
-<rect y="63.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.540s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.540s"/><set attributeName="opacity" to="0" begin="0.590s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-7"><rect x="20" y="66.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.630s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="63.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.540s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.540s" /><set attributeName="opacity" to="0" begin="0.590s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-7"><rect x="20" y="66.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.630s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-7)"><text xml:space="preserve" x="20" y="70.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOOO@@OooOoOooO@o.@oOooOOO@OooOO@OoOooO@.@oOooOooOoO@@@@@@oOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooo@</text></g>
-<rect y="67.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.630s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.630s"/><set attributeName="opacity" to="0" begin="0.680s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-8"><rect x="20" y="71.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.720s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="67.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.630s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.630s" /><set attributeName="opacity" to="0" begin="0.680s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-8"><rect x="20" y="71.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.720s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-8)"><text xml:space="preserve" x="20" y="74.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoo@@o.o@@OooOoOoO@.@OoooOoo.o@OoooOOooO@oO@oOoOoOooO@o..  O@oOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoO@</text></g>
-<rect y="72.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.720s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.720s"/><set attributeName="opacity" to="0" begin="0.770s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-9"><rect x="20" y="75.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.810s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="72.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.720s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.720s" /><set attributeName="opacity" to="0" begin="0.770s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-9"><rect x="20" y="75.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.810s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-9)"><text xml:space="preserve" x="20" y="78.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOoOooOoOooOoOooOoOooOoOooOoO@Oo@@@oO@OooOooOO@.O@OooOooO.ooooOoo@@.O@oOooOooOo@O.@OO@.O@oOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOo@</text></g>
-<rect y="76.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.810s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.810s"/><set attributeName="opacity" to="0" begin="0.860s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-10"><rect x="20" y="79.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.900s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="76.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.810s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.810s" /><set attributeName="opacity" to="0" begin="0.860s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-10"><rect x="20" y="79.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.900s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-10)"><text xml:space="preserve" x="20" y="82.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOo@.o@@@o.@@oOoOooOO@o.@@OOO.OOOO.OOO@o.@@ooOoOoOoO@@..oOOoo@OoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoooO@</text></g>
-<rect y="80.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.900s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.900s"/><set attributeName="opacity" to="0" begin="0.950s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-11"><rect x="20" y="83.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.990s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="80.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.900s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.900s" /><set attributeName="opacity" to="0" begin="0.950s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-11"><rect x="20" y="83.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.990s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-11)"><text xml:space="preserve" x="20" y="87.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOO@o   o .O@@OoOoOoO@@o.OOOooOOO.OOO.O@OOoOooOo@@@o.ooo..@@OoOoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoOo@</text></g>
-<rect y="84.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.990s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.990s"/><set attributeName="opacity" to="0" begin="1.040s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-12"><rect x="20" y="88.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.080s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="84.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.990s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="0.990s" /><set attributeName="opacity" to="0" begin="1.040s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-12"><rect x="20" y="88.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.080s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-12)"><text xml:space="preserve" x="20" y="91.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoOO@@@@@@o.oo@@OOoooOo@@.OOO.OoO.OO.@@oOooOoO@@Oo.oO@@@@@OoOooooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoo@</text></g>
-<rect y="89.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.080s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.080s"/><set attributeName="opacity" to="0" begin="1.130s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-13"><rect x="20" y="92.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.170s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="89.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.080s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.080s" /><set attributeName="opacity" to="0" begin="1.130s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-13"><rect x="20" y="92.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.170s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-13)"><text xml:space="preserve" x="20" y="95.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOoOooOoOooOoOooOoOooOoOooOooOooOooOO@@oo.o@@@OoOoOO@.OO.OOO.Ooo@oOoOoO@@Oo.oO@@OoooOoOoOoOoOooOooOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOo@</text></g>
-<rect y="93.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.170s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.170s"/><set attributeName="opacity" to="0" begin="1.220s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-14"><rect x="20" y="96.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.260s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="93.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.170s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.170s" /><set attributeName="opacity" to="0" begin="1.220s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-14"><rect x="20" y="96.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.260s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-14)"><text xml:space="preserve" x="20" y="99.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOooOoOoOoOoO@@Oo.oO@@OOo@@.oO.OOo.O.o@@OoO@@Oo oO@@ooOoOoOooOoOoOoOoOoOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoooO@</text></g>
-<rect y="97.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.260s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.260s"/><set attributeName="opacity" to="0" begin="1.310s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-15"><rect x="20" y="101.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.350s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="97.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.260s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.260s" /><set attributeName="opacity" to="0" begin="1.310s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-15"><rect x="20" y="101.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.350s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-15)"><text xml:space="preserve" x="20" y="104.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoOoOoOooOooOoOo@@Oo..o@@@O.. ..... .  oO@@@oo oO@@oOoOooOooOooOoooOooOooOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoOo@</text></g>
-<rect y="102.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.350s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.350s"/><set attributeName="opacity" to="0" begin="1.400s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-16"><rect x="20" y="105.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.440s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="102.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.350s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.350s" /><set attributeName="opacity" to="0" begin="1.400s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-16"><rect x="20" y="105.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.440s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-16)"><text xml:space="preserve" x="20" y="108.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOoOooOoOooOoOooOoOooOoOooOoOooOooOoooOooOoOooOoO@@@o..oo ..... . ...   oo. .O@O@@@@@@@@@@@@@@@@OOoOooOoOoOooOoOoooOooOoOooOoOooOoOooOoOooOoOoO@</text></g>
-<rect y="106.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.440s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.440s"/><set attributeName="opacity" to="0" begin="1.490s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-17"><rect x="20" y="109.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.530s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="106.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.440s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.440s" /><set attributeName="opacity" to="0" begin="1.490s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-17"><rect x="20" y="109.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.530s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-17)"><text xml:space="preserve" x="20" y="112.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOoOooOoOooOoOooOoOooOoOooOoOoOoOoOoO@@@@@@@@OOo  . ...        .   . .  .o.o.o.o.o.o.ooooO@@@@@@@OOooOooOoOoOoOooOoOooOoOooOoOooOoOooOooo@</text></g>
-<rect y="110.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.530s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.530s"/><set attributeName="opacity" to="0" begin="1.580s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-18"><rect x="20" y="113.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.620s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="110.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.530s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.530s" /><set attributeName="opacity" to="0" begin="1.580s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-18"><rect x="20" y="113.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.620s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-18)"><text xml:space="preserve" x="20" y="117.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOooOooOoOooOoOooOoOooOoOooOoOoOoOO@@@@@@@Oo.o..o.o... . . ................................... .o.oooo@@@@@OOooOoOooOooOoOooOoOooOoOooOoOooOoO@</text></g>
-<rect y="114.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.620s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.620s"/><set attributeName="opacity" to="0" begin="1.670s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-19"><rect x="20" y="118.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.710s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="114.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.620s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.620s" /><set attributeName="opacity" to="0" begin="1.670s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-19"><rect x="20" y="118.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.710s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-19)"><text xml:space="preserve" x="20" y="121.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoooOoOoOooOoOooOoOooOoOooOoOooO@@@@Ooo..o............ ... . .  . .  .  . .  .  .  . . . . . . ... . . ..oo.O@@oOoooOoOoOooOoOooOoOooOoOooOoOoOo@</text></g>
-<rect y="119.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.710s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.710s"/><set attributeName="opacity" to="0" begin="1.760s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-20"><rect x="20" y="122.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.800s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="119.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.710s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.710s" /><set attributeName="opacity" to="0" begin="1.760s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-20"><rect x="20" y="122.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.800s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-20)"><text xml:space="preserve" x="20" y="125.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOoOoOoOooOoOooOoOooOoOooOo@@@O..o...o.... . .. . . .  . . . . . . . . . . . . . . . . . . . . . . .    . ..O@oOoOoOoOoOooOoOooOoOooOoOooOoooO@</text></g>
-<rect y="123.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.800s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.800s"/><set attributeName="opacity" to="0" begin="1.850s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-21"><rect x="20" y="126.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.890s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="123.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.800s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.800s" /><set attributeName="opacity" to="0" begin="1.850s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-21"><rect x="20" y="126.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.890s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-21)"><text xml:space="preserve" x="20" y="129.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOoooOoOooOoOooOoOoooOoo@@o........... . .  . . . . . . ............................... . . ..  .  .   .   O@oOoOoooOoOooOoOooOoOooOoOooOOoo@</text></g>
-<rect y="127.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.890s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.890s"/><set attributeName="opacity" to="0" begin="1.940s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-22"><rect x="20" y="130.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.980s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="127.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.890s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.890s" /><set attributeName="opacity" to="0" begin="1.940s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-22"><rect x="20" y="130.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.980s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-22)"><text xml:space="preserve" x="20" y="134.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoooOooOoOooOoOooOoOooOoOoOo@O.......... . . . ..............       . . .. ... ... .. .    .. . . . .    .   . ..@OoOoOoOooOoOooOoOooOoOooOoOooOo@</text></g>
-<rect y="131.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.980s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.980s"/><set attributeName="opacity" to="0" begin="2.030s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-23"><rect x="20" y="135.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.070s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="131.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.980s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="1.980s" /><set attributeName="opacity" to="0" begin="2.030s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-23"><rect x="20" y="135.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.070s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-23)"><text xml:space="preserve" x="20" y="138.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOoOoOooOoOooOooOoOooOoOoO@....     . .......   ..........ooooOoOOOOOOOO@OOO@OOO@OOOOOOoo .. . ..  . .  . .   .O@ooOooOoOooOoOooOoOooOoOooOoOoO@</text></g>
-<rect y="136.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.070s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.070s"/><set attributeName="opacity" to="0" begin="2.120s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-24"><rect x="20" y="139.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.160s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="136.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.070s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.070s" /><set attributeName="opacity" to="0" begin="2.120s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-24"><rect x="20" y="139.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.160s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-24)"><text xml:space="preserve" x="20" y="142.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOooOoOooOoOoOooOoOooOoO@ .. .......  .....ooOOOO@O@O@@@O@@@@@@O@O@O@OOOOOOOOoOOOOOOOOOO .. . .. .   .    ...O@oOoOooOoOooOoOooOoOooOoOooOooo@</text></g>
-<rect y="140.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.160s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.160s"/><set attributeName="opacity" to="0" begin="2.210s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-25"><rect x="20" y="143.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.250s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="140.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.160s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.160s" /><set attributeName="opacity" to="0" begin="2.210s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-25"><rect x="20" y="143.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.250s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-25)"><text xml:space="preserve" x="20" y="146.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOoOooOoOooOoOooOoOooOOO...  . . ..oOOO@@@@@@OOOOOOOOOOOoOoooOoO@@@@@@@@@@O@OOOOOOO@OOO. ....    . .  . .  .OOOoooOoOooOooOoOooOoOooOoOooOoO@</text></g>
-<rect y="144.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.250s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.250s"/><set attributeName="opacity" to="0" begin="2.300s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-26"><rect x="20" y="147.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.340s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="144.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.250s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.250s" /><set attributeName="opacity" to="0" begin="2.300s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-26"><rect x="20" y="147.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.340s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-26)"><text xml:space="preserve" x="20" y="151.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoooOoOooOoOooOooOoOooOoOoOO@.. . .. o@@@@OOOoOO@@@@@@@@@@@@OOO@@@@@@Oooooooo.o.....  . oOoO. ..       .       . O@oOoOoOoOoOoOooOoOooOoOooOoOoOo@</text></g>
-<rect y="148.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.340s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.340s"/><set attributeName="opacity" to="0" begin="2.390s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-27"><rect x="20" y="152.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.430s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="148.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.340s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.340s" /><set attributeName="opacity" to="0" begin="2.390s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-27"><rect x="20" y="152.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.430s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-27)"><text xml:space="preserve" x="20" y="155.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOoOoOoOooOoOoOooOoOooOooOO... .. .OO@@@@@@@OOoooooooooooO@@OOOOoo..                  o@OOo ..        . . . . .o@ooOoOoooOoOoOooOoOooOoOooOooOo@</text></g>
-<rect y="153.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.430s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.430s"/><set attributeName="opacity" to="0" begin="2.480s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-28"><rect x="20" y="156.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.520s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="153.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.430s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.430s" /><set attributeName="opacity" to="0" begin="2.480s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-28"><rect x="20" y="156.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.520s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-28)"><text xml:space="preserve" x="20" y="159.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOooOooOoOooOoOooOoOooOoO@.. . . .oOooooo.... . .        o. .           . .         .@OO@. . .. .  .  .   .  .O@oOoooOoOoooOoOooOoOooOoOooOooO@</text></g>
-<rect y="157.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.520s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.520s"/><set attributeName="opacity" to="0" begin="2.570s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-29"><rect x="20" y="160.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.610s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="157.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.520s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.520s" /><set attributeName="opacity" to="0" begin="2.570s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-29"><rect x="20" y="160.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.610s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-29)"><text xml:space="preserve" x="20" y="163.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoooOooOoOooOoOooOoOooOoOoO@o . ..  ..         .            O@@@o       .             o@OOOo .. .. . . .  .   . O@ooOOoOooOOooOoOooOoOooOoOoOoOo@</text></g>
-<rect y="161.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.610s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.610s"/><set attributeName="opacity" to="0" begin="2.660s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-30"><rect x="20" y="165.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.700s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="161.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.610s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.610s" /><set attributeName="opacity" to="0" begin="2.660s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-30"><rect x="20" y="165.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.700s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-30)"><text xml:space="preserve" x="20" y="168.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOoOoOooOoOooOoOooOoOooOO@o . . . o@o      .             O@OOO@O     .  .          .O@oO@o . .. .  .   .  . . OOOoooOoOoooOooOoOooOoOooOooOooO@</text></g>
-<rect y="166.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.700s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.700s"/><set attributeName="opacity" to="0" begin="2.750s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-31"><rect x="20" y="169.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.790s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="166.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.700s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.700s" /><set attributeName="opacity" to="0" begin="2.750s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-31"><rect x="20" y="169.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.790s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-31)"><text xml:space="preserve" x="20" y="172.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoooOooOooOoOoOoOoOooOoOooOooo@o .. .. oOO.    .  .          o@OooOO@O.  .             .O@OoOOo ...      . .  .   .O@oOOooOoOoOoOooOoOooOoOooOooOoo@</text></g>
-<rect y="170.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.790s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.790s"/><set attributeName="opacity" to="0" begin="2.840s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-32"><rect x="20" y="173.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.880s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="170.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.790s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.790s" /><set attributeName="opacity" to="0" begin="2.840s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-32"><rect x="20" y="173.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.880s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-32)"><text xml:space="preserve" x="20" y="176.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOoOooOoooOoooOoOooOoOoOo@O.. . . o@@o  .              o@OoOoooO@Ooo        ...ooo@@oOoO@o .         .     . .OOOooOooOoOoOoOooOoOooOoOoOoOoOo@</text></g>
-<rect y="174.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.880s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.880s"/><set attributeName="opacity" to="0" begin="2.930s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-33"><rect x="20" y="177.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.970s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="174.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.880s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.880s" /><set attributeName="opacity" to="0" begin="2.930s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-33"><rect x="20" y="177.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.970s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-33)"><text xml:space="preserve" x="20" y="181.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOooOoOoOooOoOoOoOoOooOoOO@.. . . o@O@o   .         ..o@@oOoOoOoo@@@Oooooo...oOO@@@oOoOOOo ...     .   . .  ..OOOoOoOooOoooOoOooOoOooOooOooOoO@</text></g>
-<rect y="178.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.970s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.970s"/><set attributeName="opacity" to="0" begin="3.020s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-34"><rect x="20" y="182.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.060s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="178.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.970s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="2.970s" /><set attributeName="opacity" to="0" begin="3.020s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-34"><rect x="20" y="182.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.060s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-34)"><text xml:space="preserve" x="20" y="185.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOooOoOoOoOoooOooOoOooo@o.. ... OOO@OooooooooooooO@@OoOooOooOOOOOOOO@@@@OO..O@ooOoooO@. . ... .  . .  . . .O@oooOoOooOoOooOoOooOoOoOooOoOoo@</text></g>
-<rect y="183.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.060s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.060s"/><set attributeName="opacity" to="0" begin="3.110s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-35"><rect x="20" y="186.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.150s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="183.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.060s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.060s" /><set attributeName="opacity" to="0" begin="3.110s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-35"><rect x="20" y="186.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.150s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-35)"><text xml:space="preserve" x="20" y="189.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOoOooOoOooOooOoOooOoOooOoO@o .  . .O@OO@@@@@@@@@O@OOOOO@@O@OOOOoOoo.. ooOOOO@@O.@OooOoOOOo .. ..  .  .  .    .@OoOoOooOoOoOoOooOoOooOooOoOooOo@</text></g>
-<rect y="187.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.150s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.150s"/><set attributeName="opacity" to="0" begin="3.200s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-36"><rect x="20" y="190.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.240s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="187.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.150s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.150s" /><set attributeName="opacity" to="0" begin="3.200s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-36"><rect x="20" y="190.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.240s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-36)"><text xml:space="preserve" x="20" y="193.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOooOoOooOoOoOooOoOoOoOoOoo@O .. .. o@oooOooOoOOOO..o.......oooOOoO@@@@@OOO@OOO.O@oOoOoOOO... . . .         . oOOOoOoOoOooOooOoOooOoOoOoOooOoOo@</text></g>
-<rect y="191.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.240s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.240s"/><set attributeName="opacity" to="0" begin="3.290s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-37"><rect x="20" y="194.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.330s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="191.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.240s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.240s" /><set attributeName="opacity" to="0" begin="3.290s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-37"><rect x="20" y="194.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.330s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-37)"><text xml:space="preserve" x="20" y="198.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOoOooOoOoOooOoooOoOoO@. . . . @@oOoOooOoO@.@OO@O@O@@O@OOoOoOooOooOOo.OO@o@oOoOooOOO. . . .  . .        o@OooOooOoOooOooOoOooOoooOoOoOooO@</text></g>
-<rect y="195.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.330s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.330s"/><set attributeName="opacity" to="0" begin="3.380s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-38"><rect x="20" y="199.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.420s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="195.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.330s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.330s" /><set attributeName="opacity" to="0" begin="3.380s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-38"><rect x="20" y="199.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.420s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-38)"><text xml:space="preserve" x="20" y="202.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOooOoOooOooOooOoOoOoOooOoO@o .. .. o@OooOoOoooO@ @@oOoOooOooOooOoOooOoOOOO@@ @OooOoOoO@O .. . ..        .   o@oOooOooOoOoOoOooOoOoOoOooOooOoo@</text></g>
-<rect y="200.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.420s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.420s"/><set attributeName="opacity" to="0" begin="3.470s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-39"><rect x="20" y="203.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.510s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="200.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.420s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.420s" /><set attributeName="opacity" to="0" begin="3.470s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-39"><rect x="20" y="203.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.510s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-39)"><text xml:space="preserve" x="20" y="206.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOoOoOoOoOoOooOooOooOooOo@o . . . .@OOooOoOoOoO@oo@@OoOooOooOoOooOoOO@@O@oo@OoOooOoOO@o . . ..  ..       ..O@oOoOoOooOooOooOooOooOooOooOoOoO@</text></g>
-<rect y="204.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.510s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.510s"/><set attributeName="opacity" to="0" begin="3.560s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-40"><rect x="20" y="207.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.600s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="204.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.510s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.510s" /><set attributeName="opacity" to="0" begin="3.560s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-40"><rect x="20" y="207.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.600s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-40)"><text xml:space="preserve" x="20" y="210.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoooOooOooOoOooOooOoOoOoO@O.. . .. o@oOoOooOoOoO@@.oO@@@@@@@@@@O@OOOoo oO@OOO@@@@@@@Oo .. . .  .   . . .  .@OoOooOoOooOooOoOoOoOooOoOoOoOooO@</text></g>
-<rect y="208.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.600s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.600s"/><set attributeName="opacity" to="0" begin="3.650s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-41"><rect x="20" y="211.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.690s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="208.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.600s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.600s" /><set attributeName="opacity" to="0" begin="3.650s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-41"><rect x="20" y="211.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.690s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-41)"><text xml:space="preserve" x="20" y="215.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOOooOooOooOoOoOoOoOoOoooO@o . . ...O@@OOOOOoOOoOO@@Oo.....ooooOOO@@@OOO@@@@OOooo.o.... . . ..            O@oOoOooOoOoOoOoOoOooOoOoOoOoooOoo@</text></g>
-<rect y="212.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.690s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.690s"/><set attributeName="opacity" to="0" begin="3.740s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-42"><rect x="20" y="216.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.780s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="212.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.690s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.690s" /><set attributeName="opacity" to="0" begin="3.740s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-42"><rect x="20" y="216.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.780s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-42)"><text xml:space="preserve" x="20" y="219.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOoOooOoOoOoOooOooOooOoooOoOo@o .. . .  oOO@@@@@@@@@@@@OOooooo........o.ooo.o.o.. ..... . . . ..   . . .  ..O@OoOooOooOooOooOoooOooOooOooOoOoOo@</text></g>
-<rect y="217.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.780s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.780s"/><set attributeName="opacity" to="0" begin="3.830s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-43"><rect x="20" y="220.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.870s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="217.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.780s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.780s" /><set attributeName="opacity" to="0" begin="3.830s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-43"><rect x="20" y="220.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.870s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-43)"><text xml:space="preserve" x="20" y="223.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOooOooOooOooOooOoOoOoOO@... . .... .....o..o...o.o.o....... ...... .... . .    . .. ....  .  .oooooO@@OoOoOoOoOoOooOooOoOoOoOoOoOoOoOooO@</text></g>
-<rect y="221.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.870s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.870s"/><set attributeName="opacity" to="0" begin="3.920s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-44"><rect x="20" y="224.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.960s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="221.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.870s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.870s" /><set attributeName="opacity" to="0" begin="3.920s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-44"><rect x="20" y="224.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.960s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-44)"><text xml:space="preserve" x="20" y="227.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOooOoOoOoOoOoOoOoOoOooOoO@O .. . . .................. ... .  .  .  .. . ...........  ....oooooO@@@@@@@OooOoooOoOooOoOoOoOoOooOooOooOoooOoo@</text></g>
-<rect y="225.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.960s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.960s"/><set attributeName="opacity" to="0" begin="4.010s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-45"><rect x="20" y="229.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.050s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="225.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.960s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="3.960s" /><set attributeName="opacity" to="0" begin="4.010s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-45"><rect x="20" y="229.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.050s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-45)"><text xml:space="preserve" x="20" y="232.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOoOoOooOooOooOoOoOooOoOoooO@O........... .. .. ... ................. .. .      .o.ooooOO@@@@@@@@OooooooOoOoOoOoooOooOoOoOooOoOoOooOooOoOoOo@</text></g>
-<rect y="230.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.050s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.050s"/><set attributeName="opacity" to="0" begin="4.100s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-46"><rect x="20" y="233.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.140s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="230.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.050s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.050s" /><set attributeName="opacity" to="0" begin="4.100s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-46"><rect x="20" y="233.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.140s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-46)"><text xml:space="preserve" x="20" y="236.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOoOooOooOooOoOoOoooOoOooOoOoOoo@@oo.o.o.o.o.o.o.o.o.oo.o..                   .  ..@O@@@@@@OOoOooOooOoOOoOoOooOooOoOoOoOoooOoOooOooOoOoOoOoOoOo@</text></g>
-<rect y="234.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.140s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.140s"/><set attributeName="opacity" to="0" begin="4.190s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-47"><rect x="20" y="237.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.230s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="234.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.140s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.140s" /><set attributeName="opacity" to="0" begin="4.190s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-47"><rect x="20" y="237.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.230s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-47)"><text xml:space="preserve" x="20" y="240.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOoOoOoOooOoOooOoOooOoOoOooO@@@@@@@@@@@@@@@@@@@@@@OOO.             ...o.   .o o@@OooOoOooOooOoOooOoOooOooOoOoOooOoOoOoooOooOooOooOooOoooO@</text></g>
-<rect y="238.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.230s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.230s"/><set attributeName="opacity" to="0" begin="4.280s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-48"><rect x="20" y="241.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.320s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="238.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.230s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.230s" /><set attributeName="opacity" to="0" begin="4.280s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-48"><rect x="20" y="241.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.320s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-48)"><text xml:space="preserve" x="20" y="245.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOoOooOooOoOoOoOooOoOooOoooOOoOooOooOooOoOoOoOoOO@@@O...    ........ooooo. . oOOO.o@@@@OOoOoOoOooOooOoOoOoOoOoooOoOooOoOoOoOoOoOoOooOooOoOo@</text></g>
-<rect y="242.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.320s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.320s"/><set attributeName="opacity" to="0" begin="4.370s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-49"><rect x="20" y="246.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.410s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="242.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.320s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.320s" /><set attributeName="opacity" to="0" begin="4.370s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-49"><rect x="20" y="246.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.410s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-49)"><text xml:space="preserve" x="20" y="249.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOooOooOoOoOooOoooOoOooOoOooOoOooOoOooOooOooOoO@@@@OOo..oOoo . ..oooooooo.oo.. . oo.oOo.o.oOO@@@@@oOoOoOooOooOoooOoOoOoOooOoOoOoOoOooOoOoOoOoOo@</text></g>
-<rect y="247.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.410s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.410s"/><set attributeName="opacity" to="0" begin="4.460s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-50"><rect x="20" y="250.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.500s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="247.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.410s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.410s" /><set attributeName="opacity" to="0" begin="4.460s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-50"><rect x="20" y="250.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.500s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-50)"><text xml:space="preserve" x="20" y="253.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOoOoOooOooOoOoOoOooOoOooOoOoOoOooOoOoOoOO@@@@Oo..oo.oOOooo.  ..ooo.o.ooOo.. .  .oOoooO@.oooo.  .O@@@@@OoOoOooOOoOoOoooOoOooOoooOooOooOooOooOoo@</text></g>
-<rect y="251.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.500s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.500s"/><set attributeName="opacity" to="0" begin="4.550s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-51"><rect x="20" y="254.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.590s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="251.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.500s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.500s" /><set attributeName="opacity" to="0" begin="4.550s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-51"><rect x="20" y="254.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.590s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-51)"><text xml:space="preserve" x="20" y="257.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOooOoOoOooOooOooOoOooOooOooOooOooOooOo@@o ..oOOoooOOOOoO.... .ooooooo.. ... . .oOOOOO@@.O@@@@@@Oo. .o@@@ooOoooOoooOoOoOoOooOoOoOooOoOoOoOooOo@</text></g>
-<rect y="255.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.590s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.590s"/><set attributeName="opacity" to="0" begin="4.640s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-52"><rect x="20" y="258.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.680s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="255.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.590s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.590s" /><set attributeName="opacity" to="0" begin="4.640s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-52"><rect x="20" y="258.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.680s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-52)"><text xml:space="preserve" x="20" y="262.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOooOooOoOoOooOoOooOoOoOoOooOoOoOoOoO@O.@@@@@O@.O@@OOO@O .. .. O@OOo...........@OOOoOoO@.@OooOoO@@@@Oo O@OoOOooOOoOoOoooOoOoOoooOoOooOooOoOoO@</text></g>
-<rect y="259.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.680s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.680s"/><set attributeName="opacity" to="0" begin="4.730s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-53"><rect x="20" y="263.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.770s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="259.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.680s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.680s" /><set attributeName="opacity" to="0" begin="4.730s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-53"><rect x="20" y="263.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.770s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-53)"><text xml:space="preserve" x="20" y="266.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOoOoOoOooOooOoOoOoOoOooOooOoOooOooOoO@oo@OooO@O.@@ooooO@......  .oo.   .... .. o@OooOooOO@.@oOoOoooO@o@@Oo@OooOoooOoooOoOoOoooOOoOooOooOooOooo@</text></g>
-<rect y="264.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.770s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.770s"/><set attributeName="opacity" to="0" begin="4.820s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-54"><rect x="20" y="267.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.860s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="264.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.770s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.770s" /><set attributeName="opacity" to="0" begin="4.820s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-54"><rect x="20" y="267.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.860s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-54)"><text xml:space="preserve" x="20" y="270.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOooOooOoOoOooOooOooOoOooOooOoOooOooO@oOOoOOo@oo@@OOO@O@o ... ..  ......  ......O@OoOoOOO@@oo@ooOoOO@.@Oo@oO@oOoOoOoOoOoOoooOOoooOoOoOoOoOoOoOo@</text></g>
-<rect y="268.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.860s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.860s"/><set attributeName="opacity" to="0" begin="4.910s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-55"><rect x="20" y="271.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.950s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="268.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.860s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.860s" /><set attributeName="opacity" to="0" begin="4.910s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-55"><rect x="20" y="271.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.950s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-55)"><text xml:space="preserve" x="20" y="274.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOoOooOooOoOoOoOooOoOoOoOooOoOoOO@oO@oOOoOo@@.oO@O.OOo   ..... ... ..... .. .O.O@@@@@o..O@OoOoOO@.@ooOO@oO@oOoOooOoOooOOoooOOooOooOooOoOooOo@</text></g>
-<rect y="272.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.950s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.950s"/><set attributeName="opacity" to="0" begin="5.000s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-56"><rect x="20" y="275.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.040s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="272.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.950s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="4.950s" /><set attributeName="opacity" to="0" begin="5.000s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-56"><rect x="20" y="275.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.040s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-56)"><text xml:space="preserve" x="20" y="279.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOooOoOooOoOooOoooOooOooOooOoOooOo@oO@@ooOOoO@O@O.oO@O@o..... . ...... ....   o@O@o..ooO@@OOooOoOOo@oOooo@O.@OoOoOooOoOoooOOoooOooOooOoOooOoOo@</text></g>
-<rect y="276.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.040s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.040s"/><set attributeName="opacity" to="0" begin="5.090s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-57"><rect x="20" y="280.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.130s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="276.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.040s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.040s" /><set attributeName="opacity" to="0" begin="5.090s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-57"><rect x="20" y="280.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.130s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-57)"><text xml:space="preserve" x="20" y="283.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOoOoOoOooOoOoOooOooOoOooOoO@oO@oOoOOoO@o.o@@@Oo@O ... ... .   ... . ....O@oOO@@oOO@OOoOooO@.@OooOOoo@@.@oOooOooOoOoOooOoOoOoOoOoOoOooOoO@</text></g>
-<rect y="281.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.130s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.130s"/><set attributeName="opacity" to="0" begin="5.180s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-58"><rect x="20" y="284.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.220s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="281.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.130s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.130s" /><set attributeName="opacity" to="0" begin="5.180s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-58"><rect x="20" y="284.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.220s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-58)"><text xml:space="preserve" x="20" y="287.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOooOoooOoOoOoOooOoOoOoOoOoOo@Oo@OoOOo@O@o@@OOooOo@o .. . .. ..... . .. ...@OoOoOO@@O.O@ooOo@o@OoOOooOoO@OO@oOoOoOooOooOoOoOooOoOooOooOooOo@</text></g>
-<rect y="285.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.220s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.220s"/><set attributeName="opacity" to="0" begin="5.270s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-59"><rect x="20" y="288.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.310s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="285.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.220s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.220s" /><set attributeName="opacity" to="0" begin="5.270s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-59"><rect x="20" y="288.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.310s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-59)"><text xml:space="preserve" x="20" y="291.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoooOoOooOoOoOoOooOooOoOoOooOooOooOo@Oo@OoOO@.@OO.@oOoOooO@o... ....    .. .. ....o@oOoooOoo@O.OOOo@OOOoOOoOoOooO@.@OOooOoOooOoOooOoOooOoOooOoOoOoo@</text></g>
-<rect y="289.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.310s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.310s"/><set attributeName="opacity" to="0" begin="5.360s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-60"><rect x="20" y="293.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.400s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="289.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.310s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.310s" /><set attributeName="opacity" to="0" begin="5.360s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-60"><rect x="20" y="293.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.400s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-60)"><text xml:space="preserve" x="20" y="296.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOooOooOooOooOooOooOoOoOooOoo@@ @OoOoOO.@o@ @OooOoOO@.. .. . ........ .. .. o@oOoOooOo@oO@oOo@.@oOOoOOooOooO@.@OoOooOoOoOoOooOoOooOoOoOooOoOo@</text></g>
-<rect y="294.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.400s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.400s"/><set attributeName="opacity" to="0" begin="5.450s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-61"><rect x="20" y="297.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.490s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="294.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.400s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.400s" /><set attributeName="opacity" to="0" begin="5.450s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-61"><rect x="20" y="297.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.490s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-61)"><text xml:space="preserve" x="20" y="300.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOoOoOoOooOoOoOoOooOooOooOoOoO@O.@@oOOOOO.@o@oO@oOoOo@o .. .. .. ... . . .. ..O@ooOoOoO@oO@Ooo@Oo@oOOoOoOoOoOo@Oo@oOoOooOoooOoOooOoOooOooOooOoO@</text></g>
-<rect y="298.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.490s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.490s"/><set attributeName="opacity" to="0" begin="5.540s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-62"><rect x="20" y="301.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.580s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="298.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.490s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.490s" /><set attributeName="opacity" to="0" begin="5.540s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-62"><rect x="20" y="301.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.580s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-62)"><text xml:space="preserve" x="20" y="304.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOooOooOoOoOoOooOoOoOoOoOoOo@@.O@OOo@oOOoo@OOO.@OoooO@o... . . .. . .. .. ....@OOooOoO@O.OOOO@@.OOOOooOoOooOoOO@oO@oOoOooOoOoOoOooOoOooOoOoOooo@</text></g>
-<rect y="302.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.580s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.580s"/><set attributeName="opacity" to="0" begin="5.630s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-63"><rect x="20" y="305.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.670s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="302.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.580s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.580s" /><set attributeName="opacity" to="0" begin="5.630s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-63"><rect x="20" y="305.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.670s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-63)"><text xml:space="preserve" x="20" y="309.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOooOooOooOooOoOooOooOooOoOO.@@oOoOOOoOo.@oO@.OOOOoO@... .. .. .. . .. .. . O@ooOoOo@OoOoo.ooooOOOoooOOoOOoOooO@.@OooOoOoOoooOoOooOoOoOooOoOoO@</text></g>
-<rect y="306.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.670s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.670s"/><set attributeName="opacity" to="0" begin="5.720s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-64"><rect x="20" y="310.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.760s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="306.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.670s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.670s" /><set attributeName="opacity" to="0" begin="5.720s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-64"><rect x="20" y="310.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.760s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-64)"><text xml:space="preserve" x="20" y="313.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOoOoOoOoOoOooOoOooOooOooOO@.OOOoooo@o..o@Oo@oOOooOOO.... .. .. .... .. ... O@oOoOo@Oo@OOO@OO.oOooOoOOoOOoOOoOo@Oo@OooOooOoOooOoOooOoooOooOoOo@</text></g>
-<rect y="311.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.760s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.760s"/><set attributeName="opacity" to="0" begin="5.810s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-65"><rect x="20" y="314.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.850s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="311.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.760s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.760s" /><set attributeName="opacity" to="0" begin="5.810s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-65"><rect x="20" y="314.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.850s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-65)"><text xml:space="preserve" x="20" y="317.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOooOoOooOooOooOoOoOoOoOoO@@.O@oOOOoO@o.o@oOOOo@OoO@o . . . . . .  . . . .. O@ooOo@O.@OOoOoOO.oooooo@OoOOooOOoOo@.@@oOoOooOoOooOoOooOoOoOooOoo@</text></g>
-<rect y="315.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.850s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.850s"/><set attributeName="opacity" to="0" begin="5.900s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-66"><rect x="20" y="318.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.940s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="315.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.850s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.850s" /><set attributeName="opacity" to="0" begin="5.900s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-66"><rect x="20" y="318.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.940s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-66)"><text xml:space="preserve" x="20" y="321.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOoOooOooOoOoOooOooOoOo@@oo@@oOoOOOOOO.O@ooO@.OOOO@o .... ... .... .. .....OOOooO@.@OooOoOOOo.OoO.@OoOOooooOoOo@@.@OoOoOoOooOooOoOoOoOooOooOo@</text></g>
-<rect y="319.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.940s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.940s"/><set attributeName="opacity" to="0" begin="5.990s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-67"><rect x="20" y="322.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.030s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="319.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.940s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="5.940s" /><set attributeName="opacity" to="0" begin="5.990s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-67"><rect x="20" y="322.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.030s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-67)"><text xml:space="preserve" x="20" y="326.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOoOoOooOooOoOooOoOooOoOoO@oo@@oOoOOooO@@O.o@oOo@oo@oOO... . . . . . .. .. . ..@OoOO@.O@oOoOoOOOo Oo.O@oOOo.oOOOooOo@oo@oOooOoOoOoOooOooOoOoOoOoO@</text></g>
-<rect y="323.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.030s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.030s"/><set attributeName="opacity" to="0" begin="6.080s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-68"><rect x="20" y="327.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.120s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="323.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.030s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.030s" /><set attributeName="opacity" to="0" begin="6.080s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-68"><rect x="20" y="327.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.120s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-68)"><text xml:space="preserve" x="20" y="330.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOooOooOoOoOoOoOooOoOoOooO@o@@oOO@@@@OOooOo OOOoOOO.@O@O. .. ... ... . . . ... o@OoO@oO@oOoOoOOooo..oO@oOOooOOOoOoOooO@.@OoOooOooOooOooOooOooOooOo@</text></g>
-<rect y="328.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.120s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.120s"/><set attributeName="opacity" to="0" begin="6.170s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-69"><rect x="20" y="331.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.210s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="328.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.120s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.120s" /><set attributeName="opacity" to="0" begin="6.170s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-69"><rect x="20" y="331.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.210s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-69)"><text xml:space="preserve" x="20" y="334.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOooOooOooOooOooOoO@o.@@@OO.. . ......@OoOoOOoOO@o .... . . . .. .. . .. O@oo@oo@OoOooOOoooo. O@oOOoOOOOoOooOoOo@Oo@oOoOoOooOoOoOoOooOooOoOo@</text></g>
-<rect y="332.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.210s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.210s"/><set attributeName="opacity" to="0" begin="6.260s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-70"><rect x="20" y="335.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.300s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="332.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.210s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.210s" /><set attributeName="opacity" to="0" begin="6.260s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-70"><rect x="20" y="335.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.300s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-70)"><text xml:space="preserve" x="20" y="338.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOoOooOooOooOoOoOoOooOo@O...ooO@@@@@Oooo.o@OooOOOooO@.. . . .. .. . . ...... O@o@OoOOoOoOoOOoooo.O@OOoOOO@@O@O@OOoOoO@ @@ooOooOoOooOooOoOoOoOooO@</text></g>
-<rect y="336.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.300s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.300s"/><set attributeName="opacity" to="0" begin="6.350s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-71"><rect x="20" y="339.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.390s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="336.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.300s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.300s" /><set attributeName="opacity" to="0" begin="6.350s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-71"><rect x="20" y="339.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.390s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-71)"><text xml:space="preserve" x="20" y="343.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOooOooOoOoOoOoOoOooOooOoo@@.O@@@OOoOoOoOoooo.@oOooOOO.OO . .... .. ...... . . ..OOO@.OOOoOooOOo.oo.o@OO@@@@Oo.oooooOOOOO@oo@oOoOoOooOoOoOoOooOooOoo@</text></g>
-<rect y="340.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.390s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.390s"/><set attributeName="opacity" to="0" begin="6.440s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-72"><rect x="20" y="344.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.480s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="340.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.390s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.390s" /><set attributeName="opacity" to="0" begin="6.440s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-72"><rect x="20" y="344.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.480s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-72)"><text xml:space="preserve" x="20" y="347.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoOoOooOooOooOoooOooOoOo@Oo@@OoooOoO@OOoo.o.O@oOoOoOOoo.   . . . .. .  . . ... .@O@.OOOOooOOOo.ooo.O@Oo.. .ooooooooooOOOOo.@OooOooOoOooOoooOoOoOoOo@</text></g>
-<rect y="345.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.480s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.480s"/><set attributeName="opacity" to="0" begin="6.530s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-73"><rect x="20" y="348.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.570s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="345.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.480s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.480s" /><set attributeName="opacity" to="0" begin="6.530s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-73"><rect x="20" y="348.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.570s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-73)"><text xml:space="preserve" x="20" y="351.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@oOoooOoOoOooOoOoOoOoOoOoO@.OOooOoOoOOo.oOoo.o@OoOoOoOoOo. .  ..... .. .. ... ....@OOoOOOoOoOOoooooO..oO@@@@@@OOo.ooooo.ooO.O@oOooOoOooOooOOoOooOooOo@</text></g>
-<rect y="349.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.570s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.570s"/><set attributeName="opacity" to="0" begin="6.620s"/></rect>
-<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-74"><rect x="20" y="352.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.660s" dur="0.05s" fill="freeze"/></rect></clipPath>
+<rect y="349.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.570s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.570s" /><set attributeName="opacity" to="0" begin="6.620s" /></rect>
+<clipPath id="r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-74"><rect x="20" y="352.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.660s" dur="0.05s" fill="freeze" /></rect></clipPath>
 <g clip-path="url(#r-widget_3693efb5-2c84-4172-8b97-c609359fa94f-74)"><text xml:space="preserve" x="20" y="355.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">@@@@@@@@@@@@@@@@@@@@@@@@@@@. @@@@@@@@@@@@OOo..@@@@@@@@Oo.  ... ................   Oo.O@@@@@@@oOoOoo .O@@@@@@@@@@@@@@@@OOOo. O@@@@@@@@@@@@@@@@@@@@@@@@@</text></g>
-<rect y="353.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.660s" dur="0.05s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.660s"/><set attributeName="opacity" to="0" begin="6.710s"/></rect>
-<line x1="0" y1="357.0" x2="370" y2="357.0" stroke="#060606"/>
+<rect y="353.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.660s" dur="0.05s" fill="freeze" /><set attributeName="opacity" to="0.85" begin="6.660s" /><set attributeName="opacity" to="0" begin="6.710s" /></rect>
+<line x1="0" y1="357.0" x2="370" y2="357.0" stroke="#060606" />
 <text x="20" y="376.0" fill="#7d8590" font-size="13">asta0624@github:~$ whoami <tspan fill="#c5ff4a">hanish</tspan></text>
-<rect x="247" y="364.0" width="8" height="14" fill="#c5ff4a"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite"/></rect>
+<rect x="247" y="364.0" width="8" height="14" fill="#c5ff4a"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite" /></rect>
 </svg>
   
     </g>
@@ -366,21 +367,21 @@
       <svg id="svg-hero-widget_f62d9815-0ab5-4dcd-b5da-8006aa9c6d7a" xmlns="http://www.w3.org/2000/svg" width="784" height="300" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid meet">
         <defs>
           <linearGradient id="industrial-bg-widget_f62d9815-0ab5-4dcd-b5da-8006aa9c6d7a" x1="0" y1="0" x2="1" y2="1">
-            <stop stop-color="#07131A"/>
-            <stop offset="1" stop-color="#10141F"/>
+            <stop stop-color="#07131A" />
+            <stop offset="1" stop-color="#10141F" />
           </linearGradient>
           <linearGradient id="industrial-accent-widget_f62d9815-0ab5-4dcd-b5da-8006aa9c6d7a" x1="0" y1="0" x2="1" y2="0">
-            <stop stop-color="#c5ff4a"/>
-            <stop offset="1" stop-color="#E84A8A"/>
+            <stop stop-color="#c5ff4a" />
+            <stop offset="1" stop-color="#E84A8A" />
           </linearGradient>
           <pattern id="industrial-grid-widget_f62d9815-0ab5-4dcd-b5da-8006aa9c6d7a" width="40" height="40" patternUnits="userSpaceOnUse">
-            <path d="M40 0H0V40" fill="none" stroke="#17313C" stroke-width="1"/>
+            <path d="M40 0H0V40" fill="none" stroke="#17313C" stroke-width="1" />
           </pattern>
           <filter id="industrial-glow-widget_f62d9815-0ab5-4dcd-b5da-8006aa9c6d7a" x="-80%" y="-80%" width="260%" height="260%">
-            <feGaussianBlur stdDeviation="6" result="b"/>
+            <feGaussianBlur stdDeviation="6" result="b" />
             <feMerge>
-              <feMergeNode in="b"/>
-              <feMergeNode in="SourceGraphic"/>
+              <feMergeNode in="b" />
+              <feMergeNode in="SourceGraphic" />
             </feMerge>
           </filter>
         </defs>
@@ -405,7 +406,7 @@
         <path class="anim-target" d="M720 44V344" stroke="#2B4A57" style="animation-delay: 32ms; transform-origin: center;" />
         <path class="anim-target" d="M730 44V344" stroke="#17313C" style="animation-delay: 42ms; transform-origin: center;" />
 
-        <!-- Header Panel -->
+        
         <g transform="translate(20 22)">
           <circle class="anim-target" cx="0" cy="0" r="4" fill="#EF4B5A" style="animation-delay: 53ms; transform-origin: center;" />
           <circle class="anim-target" cx="18" cy="0" r="4" fill="#E6A425" style="animation-delay: 63ms; transform-origin: center;" />
@@ -418,7 +419,7 @@
         </g>
         <path class="anim-target" d="M0 44H1200" stroke="#2B4A57" style="animation-delay: 116ms; transform-origin: center;" />
 
-        <!-- Main Body -->
+        
         <g class="boot">
           <text x="38" y="82" class="label anim-target" fill="#c5ff4a" style="animation-delay: 126ms; transform-origin: center;">// OPERATOR IDENTITY / SYSTEM COMMAND</text>
           <text class="anim-target" x="38" y="139" font-size="43" font-weight="900" letter-spacing="-1.6" fill="#E7F7FC" style="animation-delay: 137ms; transform-origin: center;">HANISH</text>
@@ -428,7 +429,7 @@
           <text class="anim-target" x="38" y="250" font-size="11" letter-spacing="1.5" fill="#8BA9B5" style="animation-delay: 179ms; transform-origin: center;">iam a computer science student ,a new guy 😌
 </text>
 
-          <!-- Metrics blocks -->
+          
           <g transform="translate(38 282)">
             <path class="anim-target" d="M0 0H188L198 10V42H0Z" fill="#0C1C24" stroke="#2B4A57" style="animation-delay: 189ms; transform-origin: center;" />
             <text class="anim-target" x="14" y="16" font-size="7" letter-spacing="1.5" fill="#8BA9B5" style="animation-delay: 200ms; transform-origin: center;">LAYERS</text>
@@ -452,7 +453,7 @@
           </g>
         </g>
 
-        <!-- Right Side Signal Channels -->
+        
         <text x="760" y="64" class="label anim-target" fill="#E84A8A" style="animation-delay: 347ms; transform-origin: center;">FLAGSHIP CHANNELS</text>
         <text x="1148" y="64" text-anchor="end" class="micro anim-target" fill="#8BA9B5" style="animation-delay: 358ms; transform-origin: center;">03 PRIORITY SIGNALS</text>
         
@@ -481,15 +482,15 @@
           </g>
         
 
-        <!-- Dial radar at bottom right -->
+        
         <g transform="translate(1083 310)">
           <circle class="anim-target" r="29" fill="#0C1C24" stroke="#2B4A57" style="animation-delay: 526ms; transform-origin: center;" />
-          <circle r="20" fill="none" stroke="url(#industrial-accent-widget_f62d9815-0ab5-4dcd-b5da-8006aa9c6d7a)" stroke-dasharray="5 5"/>
+          <circle r="20" fill="none" stroke="url(#industrial-accent-widget_f62d9815-0ab5-4dcd-b5da-8006aa9c6d7a)" stroke-dasharray="5 5" />
           <path class="anim-target" d="M0-16V16M-16 0H16" stroke="#c5ff4a" style="animation-delay: 537ms; transform-origin: center;" />
           <circle class="pulse anim-target" r="4" fill="#E84A8A" style="animation-delay: 547ms; transform-origin: center;" />
         </g>
         <text x="760" y="322" class="micro anim-target" fill="#8BA9B5" style="animation-delay: 558ms; transform-origin: center;">CONTROL BUS / ONLINE</text>
-        <rect x="1" y="1" width="1198" height="358" rx="18" fill="none" stroke="#c5ff4a" stroke-opacity=".72"/>
+        <rect x="1" y="1" width="1198" height="358" rx="18" fill="none" stroke="#c5ff4a" stroke-opacity=".72" />
       </svg>
     
   
@@ -504,13 +505,13 @@
       
       <svg xmlns="http://www.w3.org/2000/svg" width="780" height="240" viewBox="0 0 780 240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <style>@keyframes cell-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7 {  0%   { opacity: 0; transform: translateY(-6px); }  100% { opacity: 1; transform: translateY(0); }}.c-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7 { opacity: 0; animation: cell-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7 0.42s cubic-bezier(.2,.8,.2,1) both; }</style>
-<defs><linearGradient id="heatmap-bg-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1420"/><stop offset="1" stop-color="#050308"/></linearGradient></defs>
-<rect width="780" height="240" rx="12" fill="url(#heatmap-bg-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7)"/>
-<rect x="0.5" y="0.5" width="779" height="239" rx="12" fill="none" stroke="#060606" stroke-width="1" stroke-opacity="0.55"/>
-<line x1="0" y1="30" x2="780" y2="30" stroke="#060606" stroke-opacity="0.35"/>
-<circle cx="22" cy="15" r="5" fill="#ff5f56"/>
-<circle cx="38" cy="15" r="5" fill="#ffbd2e"/>
-<circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<defs><linearGradient id="heatmap-bg-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1420" /><stop offset="1" stop-color="#050308" /></linearGradient></defs>
+<rect width="780" height="240" rx="12" fill="url(#heatmap-bg-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7)" />
+<rect x="0.5" y="0.5" width="779" height="239" rx="12" fill="none" stroke="#060606" stroke-width="1" stroke-opacity="0.55" />
+<line x1="0" y1="30" x2="780" y2="30" stroke="#060606" stroke-opacity="0.35" />
+<circle cx="22" cy="15" r="5" fill="#ff5f56" />
+<circle cx="38" cy="15" r="5" fill="#ffbd2e" />
+<circle cx="54" cy="15" r="5" fill="#27c93f" />
 <text x="390" y="19" fill="#7d8590" font-size="12" text-anchor="middle">asta0624@github: ~/contributions --graph</text>
 <text x="65.37121212121212" y="44" fill="#7d8590" font-size="10">Jan</text>
 <text x="118.85606060606061" y="44" fill="#7d8590" font-size="10">Feb</text>
@@ -893,17 +894,19 @@
 <rect class="c-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7" style="animation-delay:1.188s" x="733.9318181818181" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-26: 0 contributions</title></rect>
 <rect class="c-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7" style="animation-delay:0.936s" x="747.3030303030303" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-27: 0 contributions</title></rect>
 <rect class="c-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7" style="animation-delay:0.981s" x="747.3030303030303" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-28: 0 contributions</title></rect>
+<rect class="c-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7" style="animation-delay:1.026s" x="747.3030303030303" y="76.74242424242425" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-29: 0 contributions</title></rect>
+<rect class="c-widget_bb6df0a7-8268-4b1c-ad1d-7153c245cec7" style="animation-delay:1.071s" x="747.3030303030303" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-30: 0 contributions</title></rect>
 <text x="640.4469696969697" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
-<rect x="646.4469696969697" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#161b22"/>
-<rect x="659.8181818181819" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#0e4429"/>
-<rect x="673.189393939394" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#006d32"/>
-<rect x="686.5606060606061" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#26a641"/>
-<rect x="699.9318181818182" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#39d353"/>
-<rect x="713.3030303030304" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#69f0a0"/>
+<rect x="646.4469696969697" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#161b22" />
+<rect x="659.8181818181819" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#0e4429" />
+<rect x="673.189393939394" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#006d32" />
+<rect x="686.5606060606061" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#26a641" />
+<rect x="699.9318181818182" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#39d353" />
+<rect x="713.3030303030304" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#69f0a0" />
 <text x="758" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">More</text>
-<line x1="0" y1="174.29545454545453" x2="780" y2="174.29545454545453" stroke="#060606" stroke-opacity="0.25"/>
+<line x1="0" y1="174.29545454545453" x2="780" y2="174.29545454545453" stroke="#060606" stroke-opacity="0.25" />
 <text x="22" y="198.29545454545453" font-size="13" fill="#39d353"><tspan font-weight="700">35</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
-<text x="758" y="198.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">Dec 28, 2025 &#8594; Dec 28, 2026</text>
+<text x="758" y="198.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">Dec 28, 2025 &#8594; Dec 30, 2026</text>
 <text x="22" y="222.29545454545453" font-size="13" fill="#7d8590">current streak <tspan fill="#ffa657" font-weight="700">1 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ffa657" font-weight="700">2 days</tspan></text>
 <text x="758" y="222.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">12</tspan> on Oct 12, 2026</text>
 </svg>
@@ -978,126 +981,126 @@
     <svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid meet">
       <defs>
         <linearGradient id="nbg-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#0b0f14"/>
-          <stop offset="100%" stop-color="#151c25"/>
+          <stop offset="0%" stop-color="#0b0f14" />
+          <stop offset="100%" stop-color="#151c25" />
         </linearGradient>
         <radialGradient id="nglow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#c5ff4a" stop-opacity="0.9"/>
-          <stop offset="60%" stop-color="#c5ff4a" stop-opacity="0.4"/>
-          <stop offset="100%" stop-color="#c5ff4a" stop-opacity="0"/>
+          <stop offset="0%" stop-color="#c5ff4a" stop-opacity="0.9" />
+          <stop offset="60%" stop-color="#c5ff4a" stop-opacity="0.4" />
+          <stop offset="100%" stop-color="#c5ff4a" stop-opacity="0" />
         </radialGradient>
         <filter id="glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="4" result="blur"/>
-          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          <feGaussianBlur stdDeviation="4" result="blur" />
+          <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
         </filter>
       </defs>
       <rect class="anim-target" width="800" height="260" fill="url(#nbg-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" rx="12" style="animation-delay: 0ms; transform-origin: center;" />
-        <path d="M200 65 C266 65,334 65,400 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 65 C266 65,334 130,400 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 65 C266 65,334 195,400 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 130 C266 130,334 65,400 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 130 C266 130,334 130,400 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 130 C266 130,334 195,400 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 195 C266 195,334 65,400 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 195 C266 195,334 130,400 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M200 195 C266 195,334 195,400 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 65 C466 65,534 65,600 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 65 C466 65,534 130,600 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 65 C466 65,534 195,600 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 130 C466 130,534 65,600 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 130 C466 130,534 130,600 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 130 C466 130,534 195,600 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 195 C466 195,534 65,600 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 195 C466 195,534 130,600 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
-  <path d="M400 195 C466 195,534 195,600 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2"/>
+        <path d="M200 65 C266 65,334 65,400 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 65 C266 65,334 130,400 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 65 C266 65,334 195,400 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 130 C266 130,334 65,400 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 130 C266 130,334 130,400 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 130 C266 130,334 195,400 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 195 C266 195,334 65,400 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 195 C266 195,334 130,400 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M200 195 C266 195,334 195,400 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 65 C466 65,534 65,600 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 65 C466 65,534 130,600 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 65 C466 65,534 195,600 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 130 C466 130,534 65,600 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 130 C466 130,534 130,600 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 130 C466 130,534 195,600 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 195 C466 195,534 65,600 65" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 195 C466 195,534 130,600 130" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
+  <path d="M400 195 C466 195,534 195,600 195" fill="none" stroke="#c5ff4a" stroke-width="1" opacity="0.2" />
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 8ms; transform-origin: center;">
-        <animateMotion dur="2.5s" repeatCount="indefinite" path="M200 65 C266 65,334 65,400 65"/>
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M200 65 C266 65,334 65,400 65" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 16ms; transform-origin: center;">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M200 65 C266 65,334 130,400 130"/>
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M200 65 C266 65,334 130,400 130" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 24ms; transform-origin: center;">
-        <animateMotion dur="3.9s" repeatCount="indefinite" path="M200 65 C266 65,334 195,400 195"/>
+        <animateMotion dur="3.9s" repeatCount="indefinite" path="M200 65 C266 65,334 195,400 195" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 32ms; transform-origin: center;">
-        <animateMotion dur="2.5s" repeatCount="indefinite" path="M200 130 C266 130,334 65,400 65"/>
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M200 130 C266 130,334 65,400 65" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 39ms; transform-origin: center;">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M200 130 C266 130,334 130,400 130"/>
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M200 130 C266 130,334 130,400 130" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 47ms; transform-origin: center;">
-        <animateMotion dur="3.9s" repeatCount="indefinite" path="M200 130 C266 130,334 195,400 195"/>
+        <animateMotion dur="3.9s" repeatCount="indefinite" path="M200 130 C266 130,334 195,400 195" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 55ms; transform-origin: center;">
-        <animateMotion dur="2.5s" repeatCount="indefinite" path="M200 195 C266 195,334 65,400 65"/>
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M200 195 C266 195,334 65,400 65" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 63ms; transform-origin: center;">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M200 195 C266 195,334 130,400 130"/>
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M200 195 C266 195,334 130,400 130" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 71ms; transform-origin: center;">
-        <animateMotion dur="3.9s" repeatCount="indefinite" path="M200 195 C266 195,334 195,400 195"/>
+        <animateMotion dur="3.9s" repeatCount="indefinite" path="M200 195 C266 195,334 195,400 195" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 79ms; transform-origin: center;">
-        <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 65 C466 65,534 65,600 65"/>
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 65 C466 65,534 65,600 65" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 87ms; transform-origin: center;">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M400 65 C466 65,534 130,600 130"/>
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M400 65 C466 65,534 130,600 130" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 95ms; transform-origin: center;">
-        <animateMotion dur="3.9s" repeatCount="indefinite" path="M400 65 C466 65,534 195,600 195"/>
+        <animateMotion dur="3.9s" repeatCount="indefinite" path="M400 65 C466 65,534 195,600 195" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 103ms; transform-origin: center;">
-        <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 130 C466 130,534 65,600 65"/>
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 130 C466 130,534 65,600 65" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 111ms; transform-origin: center;">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M400 130 C466 130,534 130,600 130"/>
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M400 130 C466 130,534 130,600 130" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 118ms; transform-origin: center;">
-        <animateMotion dur="3.9s" repeatCount="indefinite" path="M400 130 C466 130,534 195,600 195"/>
+        <animateMotion dur="3.9s" repeatCount="indefinite" path="M400 130 C466 130,534 195,600 195" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 126ms; transform-origin: center;">
-        <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 195 C466 195,534 65,600 65"/>
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M400 195 C466 195,534 65,600 65" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 134ms; transform-origin: center;">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M400 195 C466 195,534 130,600 130"/>
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M400 195 C466 195,534 130,600 130" />
       </circle>
     
 
       <circle class="anim-target" r="2.5" fill="#c5ff4a" opacity="0.9" filter="url(#glow-widget_e90d0e83-c188-4337-a6ad-5b5acde33a66)" style="animation-delay: 142ms; transform-origin: center;">
-        <animateMotion dur="3.9s" repeatCount="indefinite" path="M400 195 C466 195,534 195,600 195"/>
+        <animateMotion dur="3.9s" repeatCount="indefinite" path="M400 195 C466 195,534 195,600 195" />
       </circle>
     
 
@@ -1236,8 +1239,8 @@
     <svg width="584" height="260" viewBox="0 0 400 174" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
       <defs>
         <linearGradient id="wkBg-widget_78748a51-53b6-49d1-a46c-d70f210fc209" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#0b0f14"/>
-          <stop offset="100%" stop-color="#151c25"/>
+          <stop offset="0%" stop-color="#0b0f14" />
+          <stop offset="100%" stop-color="#151c25" />
         </linearGradient>
       </defs>
       <rect class="anim-target" width="400" height="174" rx="12" fill="url(#wkBg-widget_78748a51-53b6-49d1-a46c-d70f210fc209)" stroke="#2b303a" stroke-width="1" style="animation-delay: 0ms; transform-origin: center;" />
@@ -1246,34 +1249,34 @@
       
       <rect class="anim-target" x="100" y="44" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18" style="animation-delay: 95ms; transform-origin: center;" />
       <rect class="anim-target" x="100" y="44" width="0" height="14" rx="4" fill="#c5ff4a" opacity="1" style="animation-delay: 126ms; transform-origin: center;">
-        <animate attributeName="width" from="0" to="113" dur="0.8s" begin="0.10s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="87" dur="0.8s" begin="0.10s" fill="freeze" />
       </rect>
       <text class="anim-target" x="94" y="55" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#f0f0f0" text-anchor="end" style="animation-delay: 158ms; transform-origin: center;">JavaScript</text>
-      <text class="anim-target" x="218" y="55" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 189ms; transform-origin: center;">47.4%</text>
+      <text class="anim-target" x="192" y="55" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 189ms; transform-origin: center;">36.4%</text>
     
 
       <rect class="anim-target" x="100" y="72" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18" style="animation-delay: 221ms; transform-origin: center;" />
       <rect class="anim-target" x="100" y="72" width="0" height="14" rx="4" fill="#c5ff4a" opacity="0.78" style="animation-delay: 253ms; transform-origin: center;">
-        <animate attributeName="width" from="0" to="50" dur="0.8s" begin="0.22s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="65" dur="0.8s" begin="0.22s" fill="freeze" />
       </rect>
       <text class="anim-target" x="94" y="83" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#f0f0f0" text-anchor="end" style="animation-delay: 284ms; transform-origin: center;">HTML</text>
-      <text class="anim-target" x="155" y="83" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 316ms; transform-origin: center;">21.1%</text>
+      <text class="anim-target" x="170" y="83" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 316ms; transform-origin: center;">27.3%</text>
     
 
       <rect class="anim-target" x="100" y="100" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18" style="animation-delay: 347ms; transform-origin: center;" />
       <rect class="anim-target" x="100" y="100" width="0" height="14" rx="4" fill="#c5ff4a" opacity="0.58" style="animation-delay: 379ms; transform-origin: center;">
-        <animate attributeName="width" from="0" to="37" dur="0.8s" begin="0.34s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="43" dur="0.8s" begin="0.34s" fill="freeze" />
       </rect>
       <text class="anim-target" x="94" y="111" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#f0f0f0" text-anchor="end" style="animation-delay: 411ms; transform-origin: center;">TypeScript</text>
-      <text class="anim-target" x="142" y="111" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 442ms; transform-origin: center;">15.8%</text>
+      <text class="anim-target" x="148" y="111" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 442ms; transform-origin: center;">18.2%</text>
     
 
       <rect class="anim-target" x="100" y="128" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18" style="animation-delay: 474ms; transform-origin: center;" />
       <rect class="anim-target" x="100" y="128" width="0" height="14" rx="4" fill="#c5ff4a" opacity="0.42" style="animation-delay: 505ms; transform-origin: center;">
-        <animate attributeName="width" from="0" to="37" dur="0.8s" begin="0.46s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="43" dur="0.8s" begin="0.46s" fill="freeze" />
       </rect>
       <text class="anim-target" x="94" y="139" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#f0f0f0" text-anchor="end" style="animation-delay: 537ms; transform-origin: center;">CSS</text>
-      <text class="anim-target" x="142" y="139" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 568ms; transform-origin: center;">15.8%</text>
+      <text class="anim-target" x="148" y="139" font-family="Consolas, monospace" font-size="9" fill="#c5ff4a" opacity="0.85" style="animation-delay: 568ms; transform-origin: center;">18.2%</text>
     
     </svg>
   
